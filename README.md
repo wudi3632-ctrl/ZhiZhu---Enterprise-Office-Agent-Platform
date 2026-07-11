@@ -17,6 +17,22 @@
 
 ---
 
+## 📸 项目展示
+
+<p align="center">
+  <img src="picture/img1.png" alt="定时任务管理界面" width="860"/>
+</p>
+<p align="center"><sub>定时任务管理 —— 可视化管理 Cron 定时任务，实时查看运行状态与执行结果（如每日 AI 行业新闻搜索、睡觉提醒）</sub></p>
+
+<br/>
+
+<p align="center">
+  <img src="picture/img2.png" alt="多智能体对话与联网搜索" width="860"/>
+</p>
+<p align="center"><sub>多智能体对话 + 联网搜索 —— 调用联网搜索并结构化呈现结果，「思考过程」可展开查看多智能体编排步骤</sub></p>
+
+---
+
 ## 目录
 
 - [一、项目简介](#一项目简介)
