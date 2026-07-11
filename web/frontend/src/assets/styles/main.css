@@ -1,0 +1,88 @@
+@import './markdown.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ChatGPT 风格色板 - 暗色为默认 */
+:root,
+.dark {
+  --bg-primary: #ffffff;
+  --bg-sidebar: #f9f9f9;
+  --bg-hover: #ececec;
+  --bg-user: #f4f4f4;
+  --border-subtle: #e5e5e5;
+  --text-primary: #0d0d0d;
+  --text-secondary: #595959;
+  --text-tertiary: #8c8c8c;
+  --accent: #10a37f;
+  --accent-hover: #0e8c6e;
+}
+
+.dark {
+  --bg-primary: #0d0d0d;
+  --bg-sidebar: #171717;
+  --bg-hover: #212121;
+  --bg-user: #2a2a2a;
+  --border-subtle: #2a2a2a;
+  --text-primary: #ececec;
+  --text-secondary: #b4b4b4;
+  --text-tertiary: #8e8e8e;
+  --accent: #19c37d;
+  --accent-hover: #1abd74;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  /* 全局基准字号上调：16px → 17px，rem 派生尺寸同步放大 */
+  font-size: 17px;
+}
+
+body {
+  font-family: 'Söhne', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 自定义滚动条 - ChatGPT 风格 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-subtle);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-tertiary);
+}
+
+/* 流式光标 */
+.streaming-cursor::after {
+  content: '▍';
+  display: inline-block;
+  margin-left: 2px;
+  animation: blink 1s step-end infinite;
+  color: var(--accent);
+  font-weight: 100;
+}
+
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}

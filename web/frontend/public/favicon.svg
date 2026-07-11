@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="zhizhu-bg" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#10a37f"/>
+      <stop offset="0.55" stop-color="#0d9488"/>
+      <stop offset="1" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <!-- 圆角方形背景：企业稳重 -->
+  <rect width="48" height="48" rx="11" fill="url(#zhizhu-bg)"/>
+  <!-- 中心到 4 个子 Agent 的连接线：Supervisor → Sub-agents 架构 -->
+  <g stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.4" stroke-linecap="round">
+    <line x1="24" y1="24" x2="12" y2="12"/>
+    <line x1="24" y1="24" x2="36" y2="12"/>
+    <line x1="24" y1="24" x2="12" y2="36"/>
+    <line x1="24" y1="24" x2="36" y2="36"/>
+  </g>
+  <!-- 4 个卫星节点：4 个子 Agent -->
+  <circle cx="12" cy="12" r="2.8" fill="#ffffff"/>
+  <circle cx="36" cy="12" r="2.8" fill="#ffffff"/>
+  <circle cx="12" cy="36" r="2.8" fill="#ffffff"/>
+  <circle cx="36" cy="36" r="2.8" fill="#ffffff"/>
+  <!-- 中心枢纽：Supervisor（白色外环 + 主色内核） -->
+  <circle cx="24" cy="24" r="6" fill="#ffffff"/>
+  <circle cx="24" cy="24" r="3.2" fill="#10a37f"/>
+</svg>

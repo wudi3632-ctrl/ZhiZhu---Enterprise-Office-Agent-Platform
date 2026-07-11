@@ -1,0 +1,17 @@
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+websockets==13.0
+pydantic==2.9.0
+
+# LangChain and Agent dependencies
+langchain-core
+langchain-openai
+langgraph
+
+# Vector database and embeddings
+pymilvus
+sentence-transformers
+
+# Utilities
+python-dotenv
+requests

@@ -1,0 +1,86 @@
+# ════════════════════════════════════════════════════════════
+# 智助 ZhiZhu - 企业办公 Agent 平台 .gitignore
+# 仓库根 = agent-system/
+# ════════════════════════════════════════════════════════════
+
+# ── 密钥 / 本地配置（绝不提交）──
+.env
+.env.*
+!.env.example
+
+# ── 大体积本地模型（4GB+，按 README 指引自行下载）──
+agents/models/
+**/models/asr/
+**/models/bge-*/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.gguf
+*.ckpt
+*.tar.gz
+# pymilvus / torch 缓存
+*.pkl
+torch_extensions/
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# ── Node / 前端 ──
+node_modules/
+web/frontend/dist/
+web/frontend/*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ── 运行时数据 / 数据库 / 向量库卷 ──
+volumes/
+backup/
+attachments/
+agents/attachments/
+agents/data/
+agents/uploads/
+web/backend/uploads/
+*.db
+*.sqlite
+*.sqlite3
+fastscheduler_state.json
+agents/fastscheduler_state.json
+web/backend/fastscheduler_state.json
+
+# ── Chainlit / 认证持久化 ──
+.chainlit/
+*.db-journal
+
+# ── 日志 ──
+*.log
+logs/
+
+# ── IDE / 编辑器 / 操作系统 ──
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# ── Claude Code 本地会话状态（不在仓库范围内,防御性忽略）──
+.claude/
